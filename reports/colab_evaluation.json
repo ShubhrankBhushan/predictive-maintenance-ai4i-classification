@@ -1,0 +1,57 @@
+{
+  "provenance": "Transcribed from the displayed outputs in notebooks/ai4i_colab_analysis.ipynb; not an independent run of src/train.py",
+  "dataset_rows": 10000,
+  "dataset_failures": 339,
+  "split": {
+    "train": 6000,
+    "validation": 2000,
+    "test": 2000
+  },
+  "failure_counts": {
+    "train": 255,
+    "validation": 45,
+    "test": 39
+  },
+  "selection_metric": "validation average precision",
+  "chosen_model": "random forest",
+  "threshold": 0.5,
+  "validation": {
+    "dummy_prior": {
+      "average_precision": 0.0225,
+      "precision": 0.0,
+      "recall": 0.0,
+      "TN": 1955,
+      "FP": 0,
+      "FN": 45,
+      "TP": 0
+    },
+    "logistic_regression": {
+      "average_precision": 0.369034,
+      "precision": 0.143519,
+      "recall": 0.688889,
+      "TN": 1770,
+      "FP": 185,
+      "FN": 14,
+      "TP": 31
+    },
+    "random_forest": {
+      "average_precision": 0.601862,
+      "precision": 0.681818,
+      "recall": 0.333333,
+      "TN": 1948,
+      "FP": 7,
+      "FN": 30,
+      "TP": 15
+    }
+  },
+  "test": {
+    "average_precision": 0.6983261969995664,
+    "precision": 0.8214285714285714,
+    "recall": 0.5897435897435898,
+    "f1": 0.6865671641791045,
+    "TN": 1956,
+    "FP": 5,
+    "FN": 16,
+    "TP": 23
+  }
+}
